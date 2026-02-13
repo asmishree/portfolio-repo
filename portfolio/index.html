@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Asmi Shree — Portfolio</title>
+  <meta name="description" content="Portfolio of Asmi Shree — Student & Developer">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="logo" href="#hero">Asmi Shree</a>
+      <nav class="nav" id="nav">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi, I'm <span class="accent">Asmi Shree</span></h1>
+          <p class="lead">MCA_DS &amp; I student at NIT Patna — passionate about building clean, efficient code with Java, Python and web technologies.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#contact">Get in touch</a>
+            <a class="btn outline" href="https://github.com/asmishree" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <!-- Simple profile card with details -->
+          <div class="card">
+            <h3>Student</h3>
+            <p><strong>College:</strong> NIT Patna</p>
+            <p><strong>Roll No:</strong> 2571009</p>
+            <p><strong>Branch:</strong> CSE (MCA_DS &amp; I)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about container">
+      <h2>About Me</h2>
+      <p>
+        I am a Computer Science student focusing on data structures, algorithms and software development. I enjoy solving problems using Java, Python and C/C++, and creating clean front-end experiences with vanilla JavaScript and modern CSS.
+      </p>
+    </section>
+
+    <!-- SKILLS GRID -->
+    <section id="skills" class="skills container">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <!-- Each skill is a card for accessibility and hover effect -->
+        <div class="skill">Java</div>
+        <div class="skill">Python</div>
+        <div class="skill">C</div>
+        <div class="skill">C++</div>
+        <div class="skill">React</div>
+        <div class="skill">DS</div>
+        <div class="skill">Algorithms</div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <p>If you'd like to reach out, send an email or connect on GitHub / LinkedIn.</p>
+
+      <div class="contact-cards">
+        <div class="card contact-card">
+          <h3>Email</h3>
+          <p id="email">asmichitransh@gmail.com</p>
+          <button id="copy-email" class="btn small">Copy email</button>
+        </div>
+
+        <div class="card contact-card">
+          <h3>GitHub</h3>
+          <p><a href="https://github.com/asmishree" target="_blank" rel="noopener noreferrer">github.com/asmishree</a></p>
+        </div>
+
+        <div class="card contact-card">
+          <h3>LinkedIn</h3>
+          <p><a href="https://www.linkedin.com/in/asmi-s-5133b1376?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer">View profile</a></p>
+        </div>
+      </div>
+
+      <!-- Simple contact form that opens mail client (beginner-friendly) -->
+      <form class="contact-form" action="mailto:asmichitransh@gmail.com" method="post" enctype="text/plain">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write a short message..."></textarea>
+        <button type="submit" class="btn primary">Send Email</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Asmi Shree — NIT Patna</p>
+      <p class="muted">Built with HTML, CSS &amp; JavaScript • Deployable to Vercel</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

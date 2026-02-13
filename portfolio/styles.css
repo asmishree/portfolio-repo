@@ -1,0 +1,84 @@
+/* styles.css
+   Modern, responsive styles for the portfolio
+   Comments explain each section to keep it beginner-friendly
+*/
+
+:root{
+  --bg:#0f1724; /* deep navy */
+  --card:#0f2740; /* soft dark blue */
+  --muted:#98a0b3;
+  --accent:#7c5cff; /* purple accent */
+  --accent-2:#3ddaf7; /* cyan accent */
+  --glass: rgba(255,255,255,0.04);
+  --radius:12px;
+  --transition:200ms ease;
+}
+
+/* Basic reset */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:linear-gradient(180deg,var(--bg),#061221);
+  color:#e6eef8;
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+}
+.container{max-width:1100px;margin:0 auto;padding:2rem}
+
+/* NAVBAR */
+.site-header{backdrop-filter: blur(6px);position:sticky;top:0;z-index:60;background:rgba(6,10,20,0.5);border-bottom:1px solid rgba(255,255,255,0.03)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:0.8rem 0}
+.logo{font-weight:700;color:var(--accent);text-decoration:none}
+.nav a{color:var(--muted);text-decoration:none;margin-left:1.25rem}
+.nav a:hover{color:var(--accent)}
+#nav-toggle{display:none;background:none;border:0;color:var(--muted);font-size:1.25rem}
+
+/* HERO */
+.hero{padding:4rem 0}
+.hero-grid{display:grid;grid-template-columns:1fr 320px;gap:2rem;align-items:center}
+.hero-text h1{font-size:2.2rem;margin-bottom:.6rem}
+.hero-text .accent{color:var(--accent)}
+.lead{color:var(--muted);margin-bottom:1rem}
+.hero-card .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:1.2rem;border-radius:var(--radius);border:1px solid rgba(255,255,255,0.03)}
+
+/* BUTTONS */
+.btn{display:inline-block;padding:0.6rem 1rem;border-radius:10px;cursor:pointer;transition:all var(--transition);text-decoration:none;color:inherit}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#001122;font-weight:600}
+.btn.outline{border:1px solid rgba(255,255,255,0.06);color:var(--accent)}
+.btn.small{padding:0.4rem 0.6rem;font-size:0.95rem}
+.btn:hover{transform:translateY(-3px)}
+
+/* ABOUT */
+.about h2,.skills h2,.contact h2{font-size:1.4rem;margin-bottom:.75rem}
+.about p{color:var(--muted);max-width:70ch}
+
+/* SKILLS GRID */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:1rem}
+.skill{background:var(--glass);padding:1rem;border-radius:12px;text-align:center;border:1px solid rgba(255,255,255,0.02);transition:transform var(--transition), box-shadow var(--transition);cursor:default}
+.skill:hover{transform:translateY(-6px);box-shadow:0 10px 30px rgba(12,18,30,0.6)}
+
+/* CONTACT CARDS */
+.contact-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1rem 0}
+.contact-card .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:1rem;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+.contact-form{margin-top:1rem;display:grid;gap:.5rem}
+.contact-form textarea{padding:.8rem;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+
+/* FOOTER */
+.site-footer{padding:2rem 0;border-top:1px solid rgba(255,255,255,0.02);margin-top:3rem}
+.footer-inner{display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.muted{color:var(--muted);font-size:.9rem}
+
+/* CARD GENERIC */
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:1rem;border-radius:var(--radius);border:1px solid rgba(255,255,255,0.03)}
+
+/* Responsive */
+@media (max-width:880px){
+  .hero-grid{grid-template-columns:1fr}
+  #nav-toggle{display:block}
+  .nav{position:fixed;right:0;top:60px;background:rgba(6,10,20,0.9);padding:1rem;border-radius:8px;display:none;flex-direction:column}
+  .nav a{margin:0.5rem 0}
+}
+
+/* Smooth scrolling */
+html{scroll-behavior:smooth}
